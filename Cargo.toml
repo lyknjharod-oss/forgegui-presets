@@ -1,0 +1,12 @@
+[package]
+name = "forgegui_presets"
+version = "0.1.0"
+edition = "2021"
+description = 'Genre visual style tokens and multi-resolution typography scaling for 1920x1080 thumbnails and 512x512 game icons.'
+license = "MIT"
+homepage = "https://forgegui.im/"
+documentation = "https://forgegui.im/editor"
+repository = "https://github.com/lyknjharod-oss/forgegui-presets"
+readme = "README.md"
+
+[dependencies]

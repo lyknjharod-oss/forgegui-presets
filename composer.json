@@ -1,0 +1,24 @@
+{
+  "name": "lyknjharod-oss/forgegui-presets",
+  "description": "Genre visual style tokens and multi-resolution typography scaling for 1920x1080 thumbnails and 512x512 game icons.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://forgegui.im/",
+  "support": {
+    "docs": "https://forgegui.im/editor"
+  },
+  "authors": [
+    {
+      "name": "Lyknj Harod",
+      "homepage": "https://forgegui.im/"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Lyknjharod\\ForgeguiPresets\\": "src/"
+    }
+  }
+}
